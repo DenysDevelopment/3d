@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="pl" class="page">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<meta name="title" content="3d - online" />
+		<meta name="description" content="3d - online" />
+
+		<meta name="robots" content="index, follow" />
+
+		<title>3d - online</title>
+		<link
+			href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./css/style.css" />
+		<link rel="stylesheet" href="./css/animate.min.css" />
+	</head>
+	<body class="page__body">
+		<div class="wrapper">
+			<header class="header">
+				<div class="container">
+					<div class="header__body">
+						<a class="logo" href="/">3DModels.online</a>
+						<div class="header__menu menu">
+							<button class="menu__icon icon-menu">
+								<span></span>
+							</button>
+							<nav class="menu__body">
+								<div class="menu__slider"></div>
+								<ul class="menu__list">
+									<li>
+										<a data-goto-section="box" href="#box" class="menu__link">
+											Modele 3D
+										</a>
+									</li>
+									<li>
+										<a
+											data-goto-section="services"
+											href="#services"
+											class="menu__link"
+										>
+											Usługi
+										</a>
+									</li>
+									<li>
+										<a
+											data-goto-section="marketing"
+											href="#marketing"
+											class="menu__link"
+										>
+											KONTAKT
+										</a>
+									</li>
+									<li>
+										<a
+											data-goto-section="kontakt"
+											href="#kontakt"
+											class="menu__link"
+										>
+											KONTAKT
+										</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+						<div class="header__social social">
+							<ul class="social__list">
+								<li class="social__item">
+									<a href="" target="_blank">
+										<svg
+											fill="#000000"
+											width="32p"
+											height="32px"
+											viewBox="0 0 24 24"
+											xmlns="http://www.w3.org/2000/svg"
+											xml:space="preserve"
+										>
+											<path
+												d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z"
+											/>
+										</svg>
+									</a>
+								</li>
+								<li class="social__item">
+									<a href="" target="_blank">
+										<svg
+											width="32px"
+											height="32px"
+											viewBox="0 0 24 24"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+										>
+											<path
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM12.3583 9.38244C11.3857 9.787 9.44177 10.6243 6.52657 11.8944C6.05318 12.0827 5.8052 12.2669 5.78263 12.4469C5.74448 12.7513 6.12559 12.8711 6.64455 13.0343C6.71515 13.0565 6.78829 13.0795 6.86327 13.1038C7.37385 13.2698 8.06068 13.464 8.41773 13.4717C8.74161 13.4787 9.1031 13.3452 9.50219 13.0711C12.226 11.2325 13.632 10.3032 13.7202 10.2831C13.7825 10.269 13.8688 10.2512 13.9273 10.3032C13.9858 10.3552 13.98 10.4536 13.9738 10.48C13.9361 10.641 12.4401 12.0318 11.6659 12.7515C11.4246 12.9759 11.2534 13.135 11.2184 13.1714C11.14 13.2528 11.0601 13.3298 10.9833 13.4038C10.509 13.8611 10.1532 14.204 11.003 14.764C11.4114 15.0331 11.7381 15.2556 12.0641 15.4776C12.4201 15.7201 12.7752 15.9619 13.2347 16.2631C13.3517 16.3398 13.4635 16.4195 13.5724 16.4971C13.9867 16.7925 14.3589 17.0579 14.8188 17.0155C15.086 16.991 15.362 16.7397 15.5022 15.9903C15.8335 14.2193 16.4847 10.382 16.6352 8.80081C16.6484 8.66228 16.6318 8.48498 16.6185 8.40715C16.6051 8.32932 16.5773 8.21842 16.4761 8.13633C16.3563 8.03911 16.1714 8.01861 16.0886 8.02C15.7125 8.0267 15.1354 8.22735 12.3583 9.38244Z"
+												fill="#000000"
+											/>
+										</svg>
+									</a>
+								</li>
+								<!-- <li class="social__item">
+									<a href="">
+										<svg
+											xmlns="http://www.w3.org/2000/svg"
+											width="24"
+											height="24"
+											viewBox="0 0 24 24"
+											fill="none"
+										>
+											<path
+												d="M19 0H5C2.239 0 0 2.239 0 5V19C0 21.761 2.239 24 5 24H19C21.762 24 24 21.761 24 19V5C24 2.239 21.762 0 19 0ZM18.861 9.237C19.07 13.854 15.627 19.002 9.531 19.002C7.677 19.002 5.952 18.459 4.499 17.527C6.241 17.732 7.979 17.249 9.359 16.168C7.922 16.141 6.71 15.192 6.293 13.888C6.808 13.986 7.314 13.957 7.775 13.832C6.196 13.515 5.107 12.093 5.142 10.572C5.584 10.818 6.091 10.966 6.628 10.983C5.167 10.006 4.753 8.076 5.612 6.6C7.231 8.586 9.65 9.893 12.378 10.03C11.899 7.977 13.458 6 15.577 6C16.52 6 17.374 6.398 17.972 7.037C18.72 6.89 19.423 6.617 20.058 6.241C19.812 7.008 19.292 7.651 18.615 8.057C19.279 7.977 19.912 7.801 20.5 7.54C20.061 8.196 19.504 8.774 18.861 9.237Z"
+											/>
+										</svg>
+									</a>
+								</li> -->
+							</ul>
+						</div>
+					</div>
+				</div>
+			</header>
+			<main class="main">
+				<section class="intro" id="d1">
+					<div class="container">
+						<div class="intro__body section-offer">
+							<h1
+								class="intro__title section-offer__title wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								Najlepsze <span>modele 3D</span> w jednym miejscu
+							</h1>
+							<p
+								class="intro__desk section-offer__desk wow animate__animated animate__fadeInUp animate__fast"
+							>
+								Oferujemy tysiące wysokiej jakości modeli 3D do gier,
+								wizualizacji architektonicznych, animacji, VR/AR oraz druku 3D.
+								Gotowe do użycia w Blender, Maya, 3ds Max i innych programach.
+							</p>
+							<a
+								data-goto-section="kontakt"
+								href="#kontakt"
+								class="intro__btn section-offer__btn btn wow animate__animated animate__fadeInUp animate__faster"
+							>
+								KONTAKT
+							</a>
+						</div>
+						<div class="intro__arrow">
+							<img src="./img/arrow-down.svg" alt="" />
+							<a data-goto-section="firma" href="#firma"></a>
+						</div>
+					</div>
+				</section>
+				<section class="online section" id="box">
+					<div class="container">
+						<h2 class="section__title wow animate__animated animate__fadeInUp">
+							Popularne modele 3D
+						</h2>
+						<div class="online__body">
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">
+										Realistyczny samochód sportowy
+									</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Wysokiej jakości model pojazdu do gier i wizualizacji.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+										>$99
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">Nowoczesny zestaw mebli</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Pakiet mebli do wizualizacji wnętrz i architektury.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+									>
+										$79
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">
+										Realistyczny samochód sportowy
+									</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Wysokiej jakości model pojazdu do gier i wizualizacji.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+										>$99
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">Nowoczesny zestaw mebli</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Pakiet mebli do wizualizacji wnętrz i architektury.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+									>
+										$79
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">
+										Realistyczny samochód sportowy
+									</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Wysokiej jakości model pojazdu do gier i wizualizacji.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+										>$99
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">Nowoczesny zestaw mebli</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Pakiet mebli do wizualizacji wnętrz i architektury.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+									>
+										$79
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">
+										Realistyczny samochód sportowy
+									</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Wysokiej jakości model pojazdu do gier i wizualizacji.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+										>$99
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">Nowoczesny zestaw mebli</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Pakiet mebli do wizualizacji wnętrz i architektury.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+									>
+										$79
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">
+										Realistyczny samochód sportowy
+									</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Wysokiej jakości model pojazdu do gier i wizualizacji.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+										>$99
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">Nowoczesny zestaw mebli</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Pakiet mebli do wizualizacji wnętrz i architektury.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+									>
+										$79
+									</a>
+								</div>
+							</div>
+
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">
+										Realistyczny samochód sportowy
+									</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Wysokiej jakości model pojazdu do gier i wizualizacji.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+										>$99
+									</a>
+								</div>
+							</div>
+							<div
+								class="card-online wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-online__img">
+									<img src="/img/online.jpg" alt="" />
+									<h3 class="card-online__title">Nowoczesny zestaw mebli</h3>
+								</div>
+								<div class="card-online__body">
+									<p class="card-online__desk">
+										Pakiet mebli do wizualizacji wnętrz i architektury.
+									</p>
+									<a
+										href="#order"
+										data-goto-section="order"
+										class="card-online__btn btn"
+									>
+										$79
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section
+					class="oferta section-bg"
+					style="background-image: url(./img/oferta.jpg)"
+					id="services"
+				>
+					<div class="container">
+						<div class="oferta__body section-offer">
+							<h2
+								class="section-offer__title wow animate__animated animate__fadeInUp"
+							>
+								Services. <span>How to use Box Phone</span>
+							</h2>
+							<p
+								class="section-offer__desk wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum
+								minima voluptatum laudantium, quod sapiente numquam
+								necessitatibus. Voluptas ut hic, quae, sequi minus maxime
+								eveniet vitae atque, aspernatur vero porro alias.
+							</p>
+							<a
+								data-goto-section="kontakt"
+								href="#kontakt"
+								class="section-offer__btn btn wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>KONTAKT</a
+							>
+						</div>
+					</div>
+				</section>
+				<section class="about section">
+					<div class="container">
+						<h2
+							class="about__title section__title wow animate__animated animate__fadeInUp"
+						>
+							Dlaczego warto wybrać nasze modele 3D?
+						</h2>
+						<div class="about__body">
+							<div
+								class="about__card card-about wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-about__title">Szeroki wybór kategorii</h3>
+								<p class="card-about__desk">
+									Pojazdy, postacie, meble, architektura, zwierzęta, broń,
+									środowisko i wiele więcej.
+								</p>
+							</div>
+
+							<div
+								class="about__card card-about wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-about__title">
+									Wsparcie dla deweloperów i artystów
+								</h3>
+								<p class="card-about__desk">
+									Low-poly do gier mobilnych, high-poly do filmów, rigged
+									characters i asset packi.
+								</p>
+							</div>
+
+							<div
+								class="about__card card-about wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-about__title">Druk 3D i prototypowanie</h3>
+								<p class="card-about__desk">
+									Modele przygotowane do druku 3D – czyste topologia, manifold
+									geometry.
+								</p>
+							</div>
+
+							<div
+								class="about__card card-about wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-about__title">Customowe zlecenia</h3>
+								<p class="card-about__desk">
+									Tworzymy modele na zamówienie – od koncepcji po gotowy asset.
+								</p>
+							</div>
+							<div
+								class="about__img wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<img src="./img/about1.jpg" alt="" />
+							</div>
+						</div>
+
+						<div class="paral">
+							<div
+								class="decor-circle decor-circle__about"
+								data-depth="0.2"
+							></div>
+							<div
+								style="
+									margin-top: 50%;
+									margin-left: 90%;
+									bottom: 0;
+									right: 20px !important;
+								"
+								class="decor-circle"
+								data-depth="0.2"
+							></div>
+						</div>
+					</div>
+				</section>
+
+				<section class="focus section" id="categories">
+					<div class="container">
+						<h2
+							class="focus__title section__title wow animate__animated animate__fadeInUp"
+						>
+							Nasze główne kategorie modeli 3D
+						</h2>
+						<div class="focus__body">
+							<div
+								class="focus__img wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<img
+									src="https://www.snapmaker.com/content/images/size/w1200/2025/09/multicolor-3d-print-examples-collage.png"
+									alt="Przykłady wysokiej jakości modeli 3D"
+								/>
+							</div>
+							<div class="focus__progress progress-focus">
+								<div class="progress-focus__column"></div>
+								<div
+									class="progress-focus__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<h3 class="progress-focus__title">Postacie i animacje</h3>
+									<img
+										src="https://images-rsg.storage.googleapis.com/wp-content/uploads/2023/01/3d-modeling-for-game-development-in-gaming-industry-1024x640.jpg"
+										alt="Modele postaci 3D"
+										style="width: 100%; border-radius: 8px; margin-bottom: 15px"
+									/>
+									<p class="progress-focus__desk">
+										Rigged i gotowe do animacji postacie ludzkie, fantasy,
+										zwierzęta. Idealne do gier, filmów i VR.
+									</p>
+									<br />
+									<ul>
+										<li>Low-poly dla gier mobilnych</li>
+										<li>High-poly z PBR teksturami</li>
+										<li>Pełne rigging i blendshapes</li>
+									</ul>
+									<br />
+									Ceny od: <strong>$49 – $299</strong>
+								</div>
+								<div class="progress-focus__column"></div>
+								<div
+									class="progress-focus__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<h3 class="progress-focus__title">Pojazdy i transport</h3>
+									<img
+										src="https://cdn.meshy.ai/landing-assets/blog/3d-modeling-for-games/vehicle-models.webp"
+										alt="Modele pojazdów 3D"
+										style="width: 100%; border-radius: 8px; margin-bottom: 15px"
+									/>
+									<p class="progress-focus__desk">
+										Samochody, samoloty, statki, motocykle – realistyczne i
+										stylizowane.
+									</p>
+									<br />
+									<ul>
+										<li>Szczegółowe wnętrza i exteriors</li>
+										<li>Optymalizacja pod Unreal/Unity</li>
+										<li>Wersje low/high poly</li>
+									</ul>
+									<br />
+									Ceny od: <strong>$79 – $399</strong>
+								</div>
+								<div class="progress-focus__column"></div>
+								<div
+									class="progress-focus__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<h3 class="progress-focus__title">Architektura i wnętrza</h3>
+									<img
+										src="https://images-rsg.storage.googleapis.com/wp-content/uploads/2023/01/Game-Environment-Outsource-3D-Modelling-1024x569.jpg"
+										alt="Modele architektoniczne 3D"
+										style="width: 100%; border-radius: 8px; margin-bottom: 15px"
+									/>
+									<p class="progress-focus__desk">
+										Budynki, mieszkania, meble i elementy wyposażenia do
+										wizualizacji.
+									</p>
+									<br />
+									<ul>
+										<li>Gotowe do V-Ray/Corona renderingu</li>
+										<li>Pakiety mebli i dekoracji</li>
+										<li>Modele exterior/interior</li>
+									</ul>
+									<br />
+									Ceny od: <strong>$59 – $499</strong>
+								</div>
+								<div class="progress-focus__column"></div>
+								<div
+									class="progress-focus__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<h3 class="progress-focus__title">Środowiska i props</h3>
+									<img
+										src="https://cdn.meshy.ai/landing-assets/blog/3d-modeling-for-games/environment-models.webp"
+										alt="Środowiska 3D"
+										style="width: 100%; border-radius: 8px; margin-bottom: 15px"
+									/>
+									<p class="progress-focus__desk">
+										Elementy otoczenia, natura, broń, rekwizyty do gier i scen.
+									</p>
+									<br />
+									<ul>
+										<li>Modularne środowiska</li>
+										<li>Pakiety assetów tematycznych</li>
+										<li>Optymalizowane pod performance</li>
+									</ul>
+									<br />
+									Ceny od: <strong>$29 – $199</strong>
+								</div>
+								<div class="progress-focus__column"></div>
+								<div
+									class="progress-focus__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<h3 class="progress-focus__title">Druk 3D i prototypy</h3>
+									<img
+										src="https://cdn.meshy.ai/landing-assets/blog/3d-modeling-for-games/prop-models.webp"
+										alt="Modele do druku 3D"
+										style="width: 100%; border-radius: 8px; margin-bottom: 15px"
+									/>
+									<p class="progress-focus__desk">
+										Modele przygotowane specjalnie do druku 3D – figurki,
+										gadżety, części.
+									</p>
+									<br />
+									<ul>
+										<li>Manifold geometry</li>
+										<li>Wsparcie i optymalizacja</li>
+										<li>Wersje kolorowe/multimaterial</li>
+									</ul>
+									<br />
+									Ceny od: <strong>$19 – $149</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- <section class="work section" id="marketing">
+					<div class="container">
+						<h2 class="section__title wow animate__animated animate__fadeInUp">
+							Marketing support for Instagram, TikTok, YouTube, websites, bots,
+							and applications.
+						</h2>
+						<div class="work__body">
+							<div
+								class="card-work wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-work__title">Minimal package - $500/month</h3>
+								<p class="card-work__desk">
+									For starting, testing the strategy, and acquiring first
+									clients.
+								</p>
+								<ul>
+									<li>Content:</li>
+									<li>8 videos for TikTok/Reels (per month)</li>
+									<li>8 sales posts (text + design)</li>
+									<li>Trend selection and relevant hashtags</li>
+									<li>Strategy:</li>
+									<li>Content plan for 1 month</li>
+									<li>Competitor analysis</li>
+									<li>Development of unique positioning</li>
+									<li>Advertising and PR:</li>
+									<li>
+										Targeted advertising (setup + testing) - budget of $100
+										included
+									</li>
+									<li>
+										2 posts in public pages/Telegram channels (up to 10k
+										subscribers)
+									</li>
+									<li>Basic audience analysis</li>
+									<li>Additional:</li>
+									<li>Profile design (bio, cover photos, style)</li>
+									<li>Support via messenger</li>
+								</ul>
+							</div>
+							<div
+								class="card-work wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-work__title">Standard package - $1000/month</h3>
+								<p class="card-work__desk">Extended reach and fast growth.</p>
+								<ul>
+									<li>Content:</li>
+									<li>12 videos for TikTok/Reels</li>
+									<li>12 sales posts</li>
+									<li>Editing + creative inserts</li>
+									<li>Content gamification (polls, challenges)</li>
+									<li>Strategy:</li>
+									<li>Deep competitor analysis</li>
+									<li>Development of marketing funnel</li>
+									<li>Integration of CTA elements to increase conversions</li>
+									<li>Advertising and PR:</li>
+									<li>
+										Targeted advertising (setup + testing) - budget $250
+										included
+									</li>
+									<li>4 posts in public pages (up to 50k subscribers)</li>
+									<li>Search for 3-5 micro-influencers for mutual PR</li>
+									<li>Additional:</li>
+									<li>Full profile packaging (logo, style, texts)</li>
+									<li>Automated post program</li>
+									<li>Consultations and support</li>
+								</ul>
+							</div>
+							<div
+								class="card-work wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<h3 class="card-work__title">Premium package - $2000/month</h3>
+								<p class="card-work__desk">
+									Scalable promotion for top growth.
+								</p>
+								<ul>
+									<li>Content:</li>
+									<li>20+ videos for TikTok/Reels</li>
+									<li>20+ sales posts</li>
+									<li>Animation and 3D effects integration</li>
+									<li>Viral challenges</li>
+									<li>Strategy:</li>
+									<li>Market analysis and trend forecasting</li>
+									<li>Launching automated funnels</li>
+									<li>Collaboration integration with brands</li>
+									<li>Advertising and PR:</li>
+									<li>
+										Targeted advertising (setup + testing) - budget $500
+										included
+									</li>
+									<li>6 posts in top public pages (100k+ subscribers)</li>
+									<li>Collaborations with bloggers (100k+ audience)</li>
+									<li>Additional:</li>
+									<li>Personal manager</li>
+									<li>Communication automation (chatbots, autoresponders)</li>
+									<li>KPI analysis and reporting</li>
+								</ul>
+							</div>
+						</div>
+						<div class="paral">
+							<div
+								style="
+									margin-top: -10%;
+									margin-left: 70%;
+									bottom: 0;
+									right: 20px !important;
+								"
+								class="decor-circle"
+								data-depth="0.2"
+							></div>
+						</div>
+					</div>
+				</section> -->
+				<section class="why section" id="our-services">
+					<h2
+						class="why__title section__title wow animate__animated animate__fadeInUp"
+					>
+						Nasze usługi w zakresie modelowania 3D
+					</h2>
+					<div class="container">
+						<div class="why__body">
+							<div
+								class="card-why wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-why__icon">
+									<!-- Ikona modelowania (można zostawić lub zmienić) -->
+									<svg
+										width="36"
+										height="32"
+										viewBox="0 0 36 32"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M34.545 12.3723C34.129 11.8318 33.5936 11.3943 32.9806 11.0938C32.3675 10.7934 31.6931 10.6381 31.0101 10.64H24.8737L25.2375 5.16216C25.2854 4.51578 25.1965 3.86658 24.9766 3.2567C24.7566 2.64682 24.4106 2.08991 23.9608 1.62214C23.5263 1.16956 23.0009 0.813633 22.4189 0.577641C21.837 0.341649 21.2116 0.230915 20.5838 0.252687C19.9147 0.27199 19.2663 0.488407 18.7203 0.87467C18.1743 1.26093 17.7552 1.79976 17.5156 2.42326L14.269 10.64H12.1686C11.8046 10.64 11.4554 10.7842 11.1979 11.0411C10.9405 11.2979 10.7959 11.6462 10.7959 12.0094V30.3806C10.7959 30.7438 10.9405 31.0921 11.1979 31.3489C11.4554 31.6057 11.8046 31.75 12.1686 31.75H27.2075C28.4125 31.7435 29.5808 31.3358 30.5271 30.5915C31.4734 29.8472 32.1434 28.809 32.4309 27.6417L35.3618 16.2684C35.5307 15.5997 35.545 14.9014 35.4035 14.2264C35.262 13.5514 34.9684 12.9174 34.545 12.3723ZM32.6986 15.6247L29.7746 26.9912C29.6381 27.5704 29.3112 28.0874 28.846 28.4597C28.3807 28.832 27.8039 29.0382 27.2075 29.0453H13.5414V13.3788H15.2025C15.4782 13.3786 15.7475 13.2955 15.9752 13.1404C16.2029 12.9853 16.3785 12.7653 16.4792 12.5092L20.069 3.42296C20.1156 3.3048 20.1941 3.20189 20.296 3.12571C20.3978 3.04953 20.5188 3.00309 20.6456 2.99158C20.8936 2.98893 21.1397 3.03674 21.3686 3.1321C21.5976 3.22746 21.8046 3.36836 21.9772 3.54621C22.1597 3.73358 22.3006 3.95731 22.3905 4.20274C22.4804 4.44818 22.5173 4.70978 22.4988 4.97044L22.0389 11.893C22.0267 12.0802 22.0532 12.2679 22.1167 12.4444C22.1802 12.621 22.2793 12.7827 22.4081 12.9194C22.5368 13.0562 22.6923 13.1651 22.8649 13.2394C23.0376 13.3137 23.2237 13.3519 23.4117 13.3515H31.0101C31.2764 13.352 31.5389 13.4141 31.7771 13.5329C32.0153 13.6517 32.2226 13.824 32.3828 14.0362C32.5557 14.2582 32.6742 14.5175 32.729 14.7932C32.7838 15.069 32.7734 15.3537 32.6986 15.6247ZM7.36391 10.64H1.87278C1.5087 10.64 1.15952 10.7842 0.902078 11.0411C0.644632 11.2979 0.5 11.6462 0.5 12.0094V30.3806C0.5 30.7438 0.644632 31.0921 0.902078 31.3489C1.15952 31.6057 1.5087 31.75 1.87278 31.75H7.36391C7.72799 31.75 8.07716 31.6057 8.33461 31.3489C8.59205 31.0921 8.73669 30.7438 8.73669 30.3806V12.0094C8.73669 11.6462 8.59205 11.2979 8.33461 11.0411C8.07716 10.7842 7.72799 10.64 7.36391 10.64ZM5.99112 29.0111H3.24556V13.3788H5.99112V29.0111Z"
+											fill="#3B3B3B"
+										/>
+									</svg>
+								</div>
+								<h3 class="card-why__title">Modelowanie 3D</h3>
+								<p class="card-why__desk">
+									Tworzymy wysokiej jakości modele 3D w programach takich jak
+									Blender, Maya czy ZBrush – od low-poly do high-poly, z pełną
+									topologią i optymalizacją.
+								</p>
+							</div>
+
+							<div
+								class="card-why wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-why__icon">
+									<svg
+										width="26"
+										height="36"
+										viewBox="0 0 26 36"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M13 15.6667C9.7511 15.6667 6.63526 16.9573 4.33794 19.2546C2.04062 21.5519 0.75 24.6678 0.75 27.9167V34.3333C0.75 34.6428 0.872917 34.9395 1.09171 35.1583C1.3105 35.3771 1.60725 35.5 1.91667 35.5H24.0833C24.3928 35.5 24.6895 35.3771 24.9083 35.1583C25.1271 34.9395 25.25 34.6428 25.25 34.3333V27.9167C25.25 24.6678 23.9594 21.5519 21.6621 19.2546C19.3647 16.9573 16.2489 15.6667 13 15.6667ZM3.08333 33.1667V31.4167H22.9167V33.1667H3.08333ZM22.9167 29.0833H3.08333V27.9167C3.08333 25.2866 4.12812 22.7643 5.98786 20.9045C7.84759 19.0448 10.3699 18 13 18C15.6301 18 18.1524 19.0448 20.0121 20.9045C21.8719 22.7643 22.9167 25.2866 22.9167 27.9167V29.0833ZM13 14.5C14.3845 14.5 15.7378 14.0895 16.889 13.3203C18.0401 12.5511 18.9373 11.4579 19.4672 10.1788C19.997 8.8997 20.1356 7.49224 19.8655 6.13437C19.5954 4.7765 18.9287 3.52922 17.9497 2.55026C16.9708 1.57129 15.7235 0.904603 14.3656 0.634506C13.0078 0.36441 11.6003 0.503033 10.3212 1.03285C9.04213 1.56266 7.94888 2.45987 7.17971 3.61101C6.41054 4.76216 6 6.11553 6 7.5C6 9.35652 6.7375 11.137 8.05025 12.4497C9.36301 13.7625 11.1435 14.5 13 14.5ZM13 2.83334C13.923 2.83334 14.8252 3.10703 15.5927 3.61981C16.3601 4.13259 16.9582 4.86143 17.3114 5.71415C17.6646 6.56687 17.7571 7.50518 17.577 8.41042C17.3969 9.31567 16.9525 10.1472 16.2998 10.7998C15.6472 11.4525 14.8157 11.8969 13.9104 12.077C13.0052 12.2571 12.0669 12.1646 11.2141 11.8114C10.3614 11.4582 9.63259 10.8601 9.11981 10.0927C8.60703 9.32523 8.33333 8.42298 8.33333 7.5C8.33333 6.26233 8.825 5.07534 9.70017 4.20017C10.5753 3.325 11.7623 2.83334 13 2.83334Z"
+											fill="#3B3B3B"
+										/>
+									</svg>
+								</div>
+								<h3 class="card-why__title">Teksturowanie i UV Mapping</h3>
+								<p class="card-why__desk">
+									Profesjonalne tekstury PBR (Albedo, Normal, Roughness,
+									Metallic), UV unwrapping, baking map oraz ręczne malowanie w
+									Substance Painter.
+								</p>
+							</div>
+
+							<div
+								class="card-why wow animate__animated animate__fadeInUp animate__delay-0.5s"
+							>
+								<div class="card-why__icon">
+									<svg
+										width="38"
+										height="36"
+										viewBox="0 0 38 36"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M18.8448 4.60378L22.4206 11.724C22.7051 12.2901 23.1236 12.7789 23.6402 13.1481C24.1568 13.5174 24.7558 13.7561 25.3858 13.8436L33.3063 14.9419L27.6041 20.5319C27.1523 20.9765 26.8158 21.5236 26.6235 22.1262C26.4313 22.7288 26.389 23.3689 26.5005 23.9914L27.8911 31.8292L20.7946 28.1684C20.2318 27.874 19.6056 27.7202 18.9698 27.7202C18.3341 27.7202 17.7079 27.874 17.1451 28.1684L10.0633 31.9134L11.3877 24.0646C11.4922 23.4406 11.4427 22.8006 11.2433 22.1999C11.044 21.5991 10.7009 21.0556 10.2436 20.6161L4.48988 15.0737L12.3994 13.8912C13.0283 13.7973 13.6248 13.5527 14.1375 13.1783C14.6502 12.804 15.0638 12.3111 15.3425 11.7423L18.8448 4.60378ZM18.8448 0.500028C18.5919 0.498405 18.3438 0.568463 18.1294 0.70201C17.9151 0.835556 17.7434 1.02707 17.6344 1.25415L13.0285 10.6368C12.932 10.8312 12.7895 10.9993 12.6133 11.1269C12.4371 11.2544 12.2324 11.3375 12.0168 11.3689L1.64612 12.9248C1.39781 12.962 1.1649 13.0675 0.973685 13.2295C0.782475 13.3914 0.64059 13.6034 0.564059 13.8414C0.487528 14.0794 0.4794 14.3339 0.540593 14.5762C0.601786 14.8186 0.729862 15.0391 0.910352 15.2128L8.45568 22.4612C8.61317 22.6122 8.73131 22.7991 8.7999 23.0058C8.86848 23.2124 8.88545 23.4326 8.84932 23.6473L7.12026 33.9378C7.07767 34.1847 7.1057 34.4386 7.20116 34.6704C7.29662 34.9022 7.45565 35.1027 7.66012 35.2489C7.86458 35.3951 8.10623 35.4812 8.35749 35.4972C8.60874 35.5133 8.85948 35.4588 9.08109 35.3399L18.3444 30.449C18.5378 30.3477 18.7531 30.2948 18.9717 30.2948C19.1902 30.2948 19.4055 30.3477 19.5989 30.449L28.9027 35.2447C29.1254 35.3611 29.3765 35.413 29.6274 35.3944C29.8782 35.3758 30.1188 35.2874 30.3216 35.1394C30.5245 34.9913 30.6815 34.7895 30.7747 34.557C30.8679 34.3245 30.8936 34.0706 30.8489 33.8243L29.0094 23.5484C28.9694 23.3353 28.982 23.1157 29.0461 22.9085C29.1102 22.7012 29.2238 22.5126 29.3773 22.3587L36.8491 15.0371C37.0278 14.8616 37.1537 14.6399 37.2125 14.397C37.2714 14.1542 37.2608 13.8997 37.1819 13.6625C37.1031 13.4253 36.9592 13.2148 36.7665 13.0546C36.5737 12.8945 36.3399 12.7912 36.0912 12.7564L25.7058 11.2921C25.4889 11.2617 25.2828 11.1792 25.1052 11.0516C24.9276 10.924 24.784 10.7552 24.6868 10.5599L20.0367 1.24317C19.9252 1.02132 19.7533 0.835081 19.5406 0.705645C19.3279 0.576209 19.083 0.508773 18.8337 0.51101L18.8448 0.500028Z"
+											fill="#3B3B3B"
+										/>
+									</svg>
+								</div>
+								<h3 class="card-why__title">Rigging, animacja i rendering</h3>
+								<p class="card-why__desk">
+									Pełny rigging postaci, animacje, setup materiałów PBR oraz
+									wysokiej jakości renderingi (Cycles, Arnold, V-Ray). Gotowe
+									assety do gier i filmów.
+								</p>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section
+					class="kontakt section-bg section-bg--big"
+					style="background-image: url(./img/kontakt.jpg)"
+					id="kontakt"
+				>
+					<div class="container">
+						<div class="kontakt__body section-offer">
+							<h2
+								class="section-offer__title wow animate__animated animate__fadeInUp"
+							>
+								<span>Skontaktuj się z nami</span>
+							</h2>
+							<form
+								action="telegram-kontakt.php"
+								method="POST"
+								class="kontakt__form"
+							>
+								<div class="kontakt__row">
+									<label class="kontakt__label">Name</label>
+									<input
+										class="kontakt__input wow animate__animated animate__fadeInUp animate__delay-0.5s"
+										type="text"
+										placeholder="John Doe"
+										required
+										name="name"
+									/>
+								</div>
+								<div
+									class="kontakt__row wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<label class="kontakt__label">33</label>
+									<input
+										class="kontakt__input"
+										type="tel"
+										required
+										name="tel"
+									/>
+								</div>
+								<div
+									class="kontakt__row wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									<label class="kontakt__label">E-mail</label>
+									<input
+										class="kontakt__input"
+										type="email"
+										placeholder="john@doe.org"
+										required
+										name="email"
+									/>
+								</div>
+								<button
+									class="section-offer__btn btn wow animate__animated animate__fadeInUp animate__delay-0.5s"
+								>
+									Wyślij wiadomość
+								</button>
+							</form>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer class="footer">
+				<div class="container">
+					<div class="footer__body">
+						<div
+							class="footer__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+						>
+							<a href="./" class="logo"> 3d online </a>
+						</div>
+
+						<div
+							class="footer__column wow animate__animated animate__fadeInUp animate__delay-0.5s"
+						>
+							<h2 class="footer__sub-title">Kontakt</h2>
+							<ul class="footer__list">
+								<li class="footer__item">
+									<a class="footer__linkto" href="mailto:biuro@avistaff.org">
+										E-mail:
+									</a>
+								</li>
+								<li class="footer__item">
+									<a class="footer__linkto" href="tel:+48791062373">
+										Telefon:
+									</a>
+								</li>
+								<li class="footer__item">
+									<a class="footer__linkto" href="https://t.me/karpi_boxphone">
+										Telegram:
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div
+						class="footer__bottom wow animate__animated animate__fadeInUp animate__delay-0.5s"
+					>
+						<script>
+							document.querySelector('.footer__bottom').innerHTML =
+								new Date().getFullYear();
+						</script>
+						© 3d | All rights reserved | Privacy Policy | Terms of Use
+					</div>
+				</div>
+			</footer>
+		</div>
+		<script src="./js/parallax.min.js"></script>
+		<script src="./js/popup.js"></script>
+		<script src="./js/wow.min.js"></script>
+		<script src="./js/script.js"></script>
+	</body>
+</html>
